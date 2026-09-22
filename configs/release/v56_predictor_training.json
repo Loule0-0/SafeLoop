@@ -13,7 +13,7 @@
   "recipes": [
     {
       "name": "v9_object_recall",
-      "summary": "Object-recall stage used by object-heavy and selected LIBERO-90 release rows.",
+      "summary": "Object-recall stage for the released predictor-head bundle.",
       "expected_checkpoints": [
         "step_003500/multitask_head.pt"
       ],
