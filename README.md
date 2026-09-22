@@ -12,7 +12,8 @@ Ya Jing<sup>3</sup>, and Chenyang Si<sup>1,*</sup>
 <sup>†</sup>Equal contribution. <sup>*</sup>Corresponding author.
 
 [Pretrained weights](https://huggingface.co/Jaqen0-0/SafeLoop) ·
-[Quickstart](#quickstart) · [Demo](#demo)
+[Quickstart](#quickstart) ·
+[Demo](assets/demo/pi0_vs_safeloop_task09_seed214_ep0_labeled_red_green_boxes.gif)
 
 > **TL;DR:** SafeLoop adds proactive hazard prediction, safe-anchor recording,
 > and motion-planned rollback to a frozen VLA without modifying its parameters.
@@ -27,10 +28,7 @@ Qwen2.5-VL-3B backbone with a compact multitask prediction head, and a
 three-action decision head over `noop`, `record`, and `rollback`.
 
 - Weights: [Jaqen0-0/SafeLoop](https://huggingface.co/Jaqen0-0/SafeLoop)
-- Training data are not included in the public release.
 - Pinned artifact manifest: [`configs/release/artifacts_pi0_v1.json`](configs/release/artifacts_pi0_v1.json)
-
-## Demo
 
 ![Pi0 gets stuck while SafeLoop rolls back and completes the task](assets/demo/pi0_vs_safeloop_task09_seed214_ep0_labeled_red_green_boxes.gif)
 
