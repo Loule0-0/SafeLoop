@@ -3,8 +3,7 @@
   "seed_selects_init_state": true,
   "huggingface": {
     "weights_repo": "Jaqen0-0/SafeLoop",
-    "weights_revision": "pi0-v1",
-    "dataset_repo": "Jaqen0-0/SafeLoop-Training-Data"
+    "weights_revision": "pi0-v1"
   },
   "task_suite": {
     "libero_object": [

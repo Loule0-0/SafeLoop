@@ -2,8 +2,7 @@
   "release": "pi0-v1",
   "huggingface": {
     "weights_repo": "Jaqen0-0/SafeLoop",
-    "weights_revision": "pi0-v1",
-    "dataset_repo": "Jaqen0-0/SafeLoop-Training-Data"
+    "weights_revision": "pi0-v1"
   },
   "heads": {
     "v9_object_recall": "prediction_heads/v9_object_recall_step3500_multitask_head.pt",

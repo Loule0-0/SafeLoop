@@ -2,8 +2,7 @@
   "release": "pi0-v1",
   "huggingface": {
     "weights_repo": "Jaqen0-0/SafeLoop",
-    "weights_revision": "pi0-v1",
-    "dataset_repo": "Jaqen0-0/SafeLoop-Training-Data"
+    "weights_revision": "pi0-v1"
   },
   "decision_head": {
     "release_checkpoint": "decision_heads/g6_safeanchor_update004.pt",

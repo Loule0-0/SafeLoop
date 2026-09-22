@@ -23,15 +23,10 @@ are stored in
 ```bash
 python scripts/download_release_weights.py \
   --output-dir "$SAFELOOP_WEIGHTS"
-
-hf download Jaqen0-0/SafeLoop-Training-Data \
-  --repo-type dataset \
-  --local-dir "$SAFELOOP_DATA"
-
-python scripts/materialize_hf_training_data.py \
-  --dataset-dir "$SAFELOOP_DATA" \
-  --out "$SAFELOOP_DATA/materialized"
 ```
+
+The training data used for the released weights are not included in the public
+release. The training entry points below accept a compatible local dataset.
 
 ## Predictor Heads
 

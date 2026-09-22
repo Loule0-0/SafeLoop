@@ -15,7 +15,7 @@ SafeLoop is an outer-loop controller for frozen manipulation policies:
 ## Artifacts
 
 - Weights: https://huggingface.co/Jaqen0-0/SafeLoop
-- Training data: https://huggingface.co/datasets/Jaqen0-0/SafeLoop-Training-Data
+- Training data: not included in the public release.
 - Weight revision: `pi0-v1`
 - Weight checksums:
   `configs/release/artifacts_pi0_v1.json` in the GitHub repository.

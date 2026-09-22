@@ -10,7 +10,7 @@ Qwen2.5-VL-3B backbone with a compact multitask prediction head, and a
 three-action decision head over `noop`, `record`, and `rollback`.
 
 - Weights: [Jaqen0-0/SafeLoop](https://huggingface.co/Jaqen0-0/SafeLoop)
-- Training data: [Jaqen0-0/SafeLoop-Training-Data](https://huggingface.co/datasets/Jaqen0-0/SafeLoop-Training-Data)
+- Training data are not included in the public release.
 - Pinned artifact manifest: [`configs/release/artifacts_pi0_v1.json`](configs/release/artifacts_pi0_v1.json)
 
 ## Demo
@@ -192,13 +192,13 @@ seed selection.
 
 ## Predictor Training
 
-Materialize the released training data:
+The predictor training implementation and recipe configuration are included for
+reference. The dataset used to train the released weights is not part of the
+public release. To train on a compatible local dataset, point `SAFELOOP_DATA` at
+its root and materialize it before running the recipes:
 
 ```bash
-export SAFELOOP_DATA="$PWD/.artifacts/safeloop_training_data"
-hf download Jaqen0-0/SafeLoop-Training-Data \
-  --repo-type dataset \
-  --local-dir "$SAFELOOP_DATA"
+export SAFELOOP_DATA=/path/to/compatible/local_dataset
 python scripts/materialize_hf_training_data.py \
   --dataset-dir "$SAFELOOP_DATA" \
   --out "$SAFELOOP_DATA/materialized"
