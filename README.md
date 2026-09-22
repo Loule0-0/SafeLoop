@@ -1,5 +1,22 @@
 # SafeLoop: Risk-Aware Rollback for Vision-Language-Action Manipulation
 
+**Accepted to the 2026 IEEE/RSJ International Conference on Intelligent Robots
+and Systems (IROS 2026).**
+
+Zeyu Lou<sup>1,†</sup>, Tianran Zhang<sup>2,†</sup>, Xinquan Yue<sup>1</sup>,
+Ya Jing<sup>3</sup>, and Chenyang Si<sup>1,*</sup>
+
+<sup>1</sup>Nanjing University &nbsp;·&nbsp;
+<sup>2</sup>The Hong Kong University of Science and Technology (Guangzhou)
+&nbsp;·&nbsp; <sup>3</sup>Beijing University of Technology<br>
+<sup>†</sup>Equal contribution. <sup>*</sup>Corresponding author.
+
+[Pretrained weights](https://huggingface.co/Jaqen0-0/SafeLoop) ·
+[Quickstart](#quickstart) · [Demo](#demo)
+
+> **TL;DR:** SafeLoop adds proactive hazard prediction, safe-anchor recording,
+> and motion-planned rollback to a frozen VLA without modifying its parameters.
+
 SafeLoop is an outer-loop safety controller for frozen manipulation policies. It
 predicts near-future body/stuck and object hazards, records safe trajectory
 anchors, executes motion-planned rollback, and resumes the base policy from the
@@ -242,6 +259,19 @@ settings are stored in
 
 ```bash
 python -m pytest -q
+```
+
+## Citation
+
+If you find SafeLoop useful, please cite:
+
+```bibtex
+@inproceedings{lou2026safeloop,
+  title     = {SafeLoop: Risk-Aware Rollback for Vision-Language-Action Manipulation},
+  author    = {Lou, Zeyu and Zhang, Tianran and Yue, Xinquan and Jing, Ya and Si, Chenyang},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year      = {2026}
+}
 ```
 
 ## License
